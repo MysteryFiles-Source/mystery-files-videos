@@ -39,3 +39,10 @@ The owner did not like cases 001 and 002: the art looked too simple, the stories
 - Playlists: add every episode to "Every Case In Order" (PLLh6ZFXeHx6g). Add text and group chat episodes to "Creepy Text Message Mysteries" (PLG4HaPPV7eUc) with add_video_to_playlist. When 3 or more episodes share another format, suggest a new playlist in the weekly meeting.
 - Metadata: category Entertainment (24), 5 to 10 accurate tags, 3 relevant hashtags, default_language en, default_audio_language en. A title that works as a hook. No tag stuffing or unrelated tags.
 - If a thumbnail or playlist step fails, still schedule the episode, then report the failure.
+
+## Extras must earn their place
+The owner wants extras (playlists and so on) only where they help the channel grow. This section overrides the list above where they differ.
+- "Every Case In Order" gets every episode. "Creepy Text Message Mysteries" is private for now: keep adding text and group chat episodes, and the weekly meeting should propose making it public once it holds 3 or more public cases. Do not create other playlists without 3 episodes that fit.
+- Thumbnails are part of the growth work, for every episode. In the trend search, also check what current Shorts covers in this niche look like, then use the idea, never someone's design. Use fresh, honest words from the story, not a formula.
+- Record each thumbnail's words and approach in log.json as "thumbnail". The weekly review compares them with results and writes what to try next in LEARNINGS.md. Thumbnails mostly matter on the channel page, search and home, less in the Shorts feed, where the first frame does that job. Do not credit a thumbnail with results the data cannot show.
+- Custom thumbnails work on this channel since 2026-12-29 (account verified).
