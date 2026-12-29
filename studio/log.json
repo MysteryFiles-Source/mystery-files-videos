@@ -1,3 +1,33 @@
 [
-  {"case": 2, "publish_date": "2026-12-29", "title": "Who Ate The Moon? | Mystery Files 002", "video_id": "aGVs3tIzfQM", "file": "episodes/case-002.mp4", "premise": "someone bit the moon", "characters": ["Detective Raccoon", "pigeon in sneakers", "vending machine with legs", "the moon"], "culprit": "the detective himself", "ending": "someone also ate the sun"}
+ {
+  "case": 2,
+  "publish_date": "2026-12-29",
+  "title": "Who Ate The Moon? | Mystery Files 002",
+  "video_id": "aGVs3tIzfQM",
+  "file": "episodes/case-002.mp4",
+  "premise": "someone bit the moon",
+  "characters": [
+   "Detective Raccoon",
+   "pigeon in sneakers",
+   "vending machine with legs",
+   "the moon"
+  ],
+  "culprit": "the detective himself",
+  "ending": "someone also ate the sun"
+ },
+ {
+  "case": 3,
+  "publish_date": "2026-12-30",
+  "title": "My Roommate Says I'm In The Kitchen. I'm At Work. | Mystery Files 003",
+  "video_id": "9JgmbWEyY6k",
+  "file": "episodes/case-003.mp4",
+  "premise": "roommate texts that you are in the kitchen while you are at work",
+  "characters": [
+   "dex",
+   "jules",
+   "kitchen guy"
+  ],
+  "culprit": "a double who is a better roommate",
+  "ending": "previous victims text from an unknown number"
+ }
 ]
