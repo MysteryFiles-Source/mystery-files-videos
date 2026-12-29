@@ -32,3 +32,10 @@ The owner did not like cases 001 and 002: the art looked too simple, the stories
 - Before writing, read studio/LEARNINGS.md and apply it. Look at frames of the last two episodes and make this one better in at least one clear way (sharper hook, better picture, smoother motion, stronger sound, tighter script, better last line).
 - Try one small new idea per episode and write it in the "experiment" field in log.json so the weekly review can compare results.
 - End on something that makes people want to rewatch or comment honestly. No engagement bait, fake claims, or asking for spam comments.
+
+## YouTube extras for every episode
+- Thumbnail: use studio/thumb.py. The episode's strongest drawn shot, 1 to 4 huge words, one short text bubble. 9:16, under 2 MB, saved as thumbs/case-NNN.jpg. Keep faces and words between y=620 and y=3200 (YouTube crops to 4:5 on some pages). LOOK at it at small size. Never show something that is not in the episode. Change the crop, layout and accent color each time.
+- After upload, set it with Zapier action upload_video_thumbnail (video_id, thumbnail = the GitHub Pages link to the jpg).
+- Playlists: add every episode to "Every Case In Order" (PLLh6ZFXeHx6g). Add text and group chat episodes to "Creepy Text Message Mysteries" (PLG4HaPPV7eUc) with add_video_to_playlist. When 3 or more episodes share another format, suggest a new playlist in the weekly meeting.
+- Metadata: category Entertainment (24), 5 to 10 accurate tags, 3 relevant hashtags, default_language en, default_audio_language en. A title that works as a hook. No tag stuffing or unrelated tags.
+- If a thumbnail or playlist step fails, still schedule the episode, then report the failure.
