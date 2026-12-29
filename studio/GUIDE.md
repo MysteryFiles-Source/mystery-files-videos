@@ -1,18 +1,28 @@
-# Mystery Files episode guide
+# Mystery Files episode guide (style 2, from case 003)
 
-Series: Fictional Mystery Files. Original animated mystery shorts, strange and funny, fast brainrot-style editing. Audience: teens and adults (not made for kids).
+Series: Fictional Mystery Files. Original mystery shorts told through made-up phone screens. Creepy setup, funny escalation, eerie last line. Audience: teens and adults (not made for kids).
 
-## Every episode
-- New mystery, setting, suspects, culprit, twist and ending. Compare with log.json. Never reuse a premise or culprit from the last 30 cases. Detective Raccoon may return but was the culprit in 002, so never again.
-- A complete story: hook in the first 2 seconds, suspects or clues, a twist, a payoff.
-- Vary the look: palettes, camera moves, music tempo and melody, and structure. Do not just swap words in the last episode. The aura counter is a joke from 002, not a fixture.
-- Draw new original characters with code. No existing memes characters, brands, logos, real people, songs or clips.
-- Slang from current trends, used lightly. No sexual, hateful, gory, dangerous, self-harm, political or tragic topics. Nothing aimed at young children.
-- 1080x1920, 30 fps, 20 to 45 seconds, H.264 and AAC. No full-screen flashing faster than 3 times a second.
-- Captions in the top third, clear of the bottom 20% and right edge.
+The owner did not like cases 001 and 002: the art looked too simple, the stories and jokes were weak, and the pacing and captions were off. Do not go back to flat cartoon animals, sunburst backgrounds, aura counters or word-by-word pop captions. Case 003 (studio/ep3.py) is the model for quality.
 
-## Kit
-- ep1.py: canvas class C (draw helpers at 2x), glow, sky, machine, raccoon, pim, packet, captions.
-- ep2.py: fast style, word-pop captions, beats list, music and gibberish voices. `python3 ep2.py check` draws a sheet; `python3 ep2.py full` renders.
-- Write each new episode as studio/epNNN.py, importing helpers and defining its own characters, scenes and music.
-- Needs only Pillow, numpy, scipy and ffmpeg.
+## Story
+- First message lands in the first half second and is already wrong ("why are you cooking in the dark").
+- One simple impossible idea, escalated 4 or 5 times. Characters react like real, funny people. Jokes come from character and underreaction, not from slang lists.
+- A visual shock near the middle, a turn that is funnier than expected, and a last line that changes what came before and makes people rewatch.
+- Read the whole script as a conversation first. Cut any line that does not scare, amuse or move the story.
+- New premise, names, relationships and ending each time. Compare with log.json. Do not repeat a doppelganger, roommate or "unknown number" ending within 30 cases.
+
+## Screens
+- Rotate the main format: group chat, search history, shared notes app, doorbell alerts, delivery tracking, dating chat, work chat, calendar invites, reviews, voice-note transcript, camera roll, family location, smart-home log. Use 3 or more kinds of screen per episode.
+- Include at least one detailed drawn picture with light, shadow, depth and grain, like kitchen() in ep3.py.
+- Invented interfaces only. No real app names, logos, look-alike layouts, brands, real people, real phone numbers or addresses. Never make something that could pass as real evidence or real news.
+- Change the color theme, layout details, music and tempo every time.
+
+## Pacing and captions
+- 28 to 45 seconds. Short messages, 1 to 2.2 seconds each, longer for long lines. Typing dots before replies. Everything must be readable once at normal speed.
+- Message text at least 54 px. Big captions only for the hook and 2 or 3 key moments.
+- Key content between y=300 and y=1450, clear of the bottom 20% and right edge.
+
+## Limits
+- 1080x1920, 30 fps, H.264 and AAC, under 40 MB. No full-screen flashing faster than 3 times a second.
+- No sexual, hateful, gory, self-harm, real-tragedy or political content. Nothing aimed at young children.
+- Needs only Pillow, numpy, scipy, ffmpeg and the Inter font. `python3 ep3.py check` draws a sheet; `python3 ep3.py full` renders.
