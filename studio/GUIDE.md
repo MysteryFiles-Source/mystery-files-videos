@@ -26,3 +26,9 @@ The owner did not like cases 001 and 002: the art looked too simple, the stories
 - 1080x1920, 30 fps, H.264 and AAC, under 40 MB. No full-screen flashing faster than 3 times a second.
 - No sexual, hateful, gory, self-harm, real-tragedy or political content. Nothing aimed at young children.
 - Needs only Pillow, numpy, scipy, ffmpeg and the Inter font. `python3 ep3.py check` draws a sheet; `python3 ep3.py full` renders.
+
+## Keep improving
+- The owner loves the case 003 style. Keep what works and raise the craft every episode.
+- Before writing, read studio/LEARNINGS.md and apply it. Look at frames of the last two episodes and make this one better in at least one clear way (sharper hook, better picture, smoother motion, stronger sound, tighter script, better last line).
+- Try one small new idea per episode and write it in the "experiment" field in log.json so the weekly review can compare results.
+- End on something that makes people want to rewatch or comment honestly. No engagement bait, fake claims, or asking for spam comments.
