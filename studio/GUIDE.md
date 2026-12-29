@@ -1,6 +1,6 @@
-# Mystery Files episode guide (style 2, from case 003)
+# Wrong Window Files episode guide (style 2, from case 003)
 
-Series: Fictional Mystery Files. Original mystery shorts told through made-up phone screens. Creepy setup, funny escalation, eerie last line. Audience: teens and adults (not made for kids).
+Series and channel: Wrong Window Files (@wrongwindowfiles, renamed from BYTT on 2026-12-29; earlier called Mystery Files). Every title ends in "| Wrong Window Files NNN". The pale smiling face in the lit window is the channel mascot: he may be hidden somewhere now and then, but he is not the answer to every case. Original mystery shorts told through made-up phone screens. Creepy setup, funny escalation, eerie last line. Audience: teens and adults (not made for kids).
 
 The owner did not like cases 001 and 002: the art looked too simple, the stories and jokes were weak, and the pacing and captions were off. Do not go back to flat cartoon animals, sunburst backgrounds, aura counters or word-by-word pop captions. Case 003 (studio/ep3.py) is the model for quality.
 
