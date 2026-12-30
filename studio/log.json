@@ -31,5 +31,24 @@
   "culprit": "a double who is a better roommate",
   "ending": "previous victims text from an unknown number",
   "thumbnail": "THAT'S NOT ME + purple text bubble, face in the window, orange accent"
+ },
+ {
+  "case": 4,
+  "publish_date": "2026-12-31",
+  "title": "My House App Says I Had A Guest For 298 Nights. I Live Alone. | Wrong Window Files 004",
+  "video_id": "jRJ7WmeSX5g",
+  "file": "episodes/case-004.mp4",
+  "premise": "a smart-home year in review says a woman who lives alone had a guest for 298 nights",
+  "characters": [
+   "nora",
+   "theo",
+   "the one in the attic",
+   "the cat"
+  ],
+  "culprit": "a gentle long-armed attic resident; the recap was made for it, and nora is the guest",
+  "ending": "at midnight its 2027 goal is to say hi to its guest while she is awake, then the attic door opens",
+  "main_format": "year-in-review slides, plus light-theme chat, photo of the year, lock screen",
+  "thumbnail": "I LIVE ALONE over the bed with long arms fixing the blanket, no text bubble, mustard accent",
+  "experiment": "story told mainly by bold recap slides where 'you' is not the person reading; strangest line fully on screen in frame one"
  }
 ]
