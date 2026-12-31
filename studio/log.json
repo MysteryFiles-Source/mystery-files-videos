@@ -52,8 +52,27 @@
   "experiment": "story told mainly by bold recap slides where 'you' is not the person reading; strangest line fully on screen in frame one"
  },
  {
-  "case": 5,
+  "case": 6,
   "publish_date": "2027-01-01",
+  "title": "I Left My Old Self In 2026. He Came Back. | Wrong Window Files 006",
+  "video_id": "",
+  "file": "episodes/case-006.mp4",
+  "premise": "after the 'leaving my old self in 2026' trend, the old self rings the doorbell with a suitcase",
+  "characters": [
+   "me",
+   "mads",
+   "the old self",
+   "whoever came in at midnight"
+  ],
+  "culprit": "the thing that came in at midnight as 'the new you'; the old self came back to warn",
+  "ending": "living room camera shows it behind the sofa: turn around",
+  "main_format": "realistic night-vision doorbell and room footage, chat, activity log",
+  "thumbnail": "HE CAME BACK over the hooded face with eye shine, no bubble, red accent",
+  "experiment": "realistic footage instead of drawings, opens on footage, built on a trend while it is live"
+ },
+ {
+  "case": 5,
+  "publish_date": "2027-01-02",
   "title": "My Package Got Out Of The Truck. It's Walking To My House. | Wrong Window Files 005",
   "video_id": "ayoAJ1Jjovs",
   "file": "episodes/case-005.mp4",

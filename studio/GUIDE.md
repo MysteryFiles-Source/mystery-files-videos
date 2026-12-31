@@ -45,3 +45,14 @@ The owner wants extras only where they help the channel grow. This section overr
 - Record each thumbnail's words and approach in log.json as "thumbnail". The weekly review compares them with results and writes what to try next in LEARNINGS.md. Thumbnails mostly matter on the channel page, search and home, less in the Shorts feed, where the first frame does that job. Do not credit a thumbnail with results the data cannot show.
 - Custom thumbnails work on this channel since 2026-12-29 (account verified).
 - NO PLAYLISTS for now, by the owner's decision on 2026-12-29. Do not create, fill, publish or link to playlists. The two existing ones are private and stay that way until the owner asks.
+
+## STYLE 3 (2026-12-31): REALISTIC FOOTAGE. This overrides anything above that conflicts
+The owner asked for far more realistic videos built on current memes. Case 006 (studio/ep6.py with studio/cam.py) is now the quality model.
+- At least half of every episode is realistic footage made with cam.py: doorbell, hallway, garage, baby monitor, dashcam, store camera, trail camera, video call, body of a found phone clip. Build real 3D scenes. Phone screens are glue between shots, at most two chat scenes of 6 to 8 seconds.
+- Open ON footage with the hook text already on screen in the very first frame. Never start on an empty screen (case 003 did).
+- No cute drawn characters, googly eyes, toy-like towns or flat cartoons (case 005 did). They look aimed at children and are not realistic.
+- Every episode starts from a trend or meme that is live THIS week. Search first, name the trend in the first line, then make it go wrong. Retell the idea in our own words and pictures: no copied clips, sounds, characters, brands or real people. If a trend is fading, skip it. Record it in log.json as "trend".
+- Real cameras are imperfect: noise, blown highlights, lens curve, 12 fps, small glitches, eye shine, things half seen. Hide the scare in the background before it is pointed out.
+- Vary the camera, place, colour (night vision, daylight, warm indoor), figure and scare each time. A hooded figure may not be the threat again within 10 cases. The story must still be funny.
+- Because it can look real: status must include containsSyntheticMedia true, and the description must say it is fictional and computer-made. Never present it as real, never imitate a real case, place, person or news.
+- Render time: cam.render takes about 8 CPU seconds a frame at 432x768, so about 15 minutes for 200 frames on 2 cores. Test with a few frames first, render in the background and poll, save frames to disk so a stopped render can continue. Keep total footage under 20 seconds. Use CRF 26 (grain makes big files).
