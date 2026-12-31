@@ -50,5 +50,24 @@
   "main_format": "year-in-review slides, plus light-theme chat, photo of the year, lock screen",
   "thumbnail": "I LIVE ALONE over the bed with long arms fixing the blanket, no text bubble, mustard accent",
   "experiment": "story told mainly by bold recap slides where 'you' is not the person reading; strangest line fully on screen in frame one"
+ },
+ {
+  "case": 5,
+  "publish_date": "2027-01-01",
+  "title": "My Package Got Out Of The Truck. It's Walking To My House. | Wrong Window Files 005",
+  "video_id": "ayoAJ1Jjovs",
+  "file": "episodes/case-005.mp4",
+  "premise": "a delivery tracker says the package got out of the truck and is coming on foot",
+  "characters": [
+   "the person waiting",
+   "mom, who is never surprised",
+   "package 1 of 2, in red shoes",
+   "package 2 of 2"
+  ],
+  "culprit": "package 2 of 2, a building-sized box that was on the map the whole time; package 1 ran ahead to warn you",
+  "ending": "contents: none yet, then the flaps close over the screen; the new box is addressed to mom, who texts the same line that opened the first chat",
+  "main_format": "live delivery tracker with a moving map, plus dark-theme chat with mom, delivery photo, notification",
+  "thumbnail": "IT WALKED HERE over both boxes looking at each other, no text bubble, yellow accent",
+  "experiment": "the culprit is visible in the map and photo from the first frame, and the last line repeats the first chat message to reward a rewatch"
  }
 ]
