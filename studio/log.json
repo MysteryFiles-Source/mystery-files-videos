@@ -89,5 +89,25 @@
   "thumbnail": "IT WALKED HERE over both boxes looking at each other, no text bubble, yellow accent",
   "experiment": "the culprit is visible in the map and photo from the first frame, and the last line repeats the first chat message to reward a rewatch",
   "status": "withdrawn by the owner on 2026-12-31: looked like a kids cartoon. Kept private on YouTube. Do not publish, re-upload or report as a problem."
+ },
+ {
+  "case": 8,
+  "publish_date": "2027-01-03",
+  "title": "The Man At My Night Job Faces The Wall. He's Counting. | Wrong Window Files 008",
+  "video_id": "",
+  "file": "episodes/case-008.mp4",
+  "premise": "a night worker finds out the man who faces the laundromat wall is counting, and everyone else knows to hide",
+  "characters": [
+   "night worker",
+   "the wall man",
+   "rick the manager",
+   "greg, who didnt hide"
+  ],
+  "culprit": "the wall man plays hide and seek",
+  "ending": "his shoes stop in front of the hiding place and a text from rick buzzes: did he find you",
+  "main_format": "AI footage from Runway, real voices, one chat",
+  "trend": "joke new year resolutions",
+  "thumbnail": "READY OR NOT, man facing us, yellow accent",
+  "experiment": "lifelike AI footage and spoken voices"
  }
 ]

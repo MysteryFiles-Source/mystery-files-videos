@@ -56,3 +56,8 @@ The owner asked for far more realistic videos built on current memes. Case 006 (
 - Vary the camera, place, colour (night vision, daylight, warm indoor), figure and scare each time. A hooded figure may not be the threat again within 10 cases. The story must still be funny.
 - Because it can look real: status must include containsSyntheticMedia true, and the description must say it is fictional and computer-made. Never present it as real, never imitate a real case, place, person or news.
 - Render time: cam.render takes about 8 CPU seconds a frame at 432x768, so about 15 minutes for 200 frames on 2 cores. Test with a few frames first, render in the background and poll, save frames to disk so a stopped render can continue. Keep total footage under 20 seconds. Use CRF 26 (grain makes big files).
+
+## Numbering and paid footage (2026-12-31)
+- Case 007 is reserved for 2027-01-02, because case 008 was made early for 2027-01-03. Use the smallest number above 006 that is not in log.json.
+- Case 008 uses paid Runway footage. The automatic daily task must NEVER call Runway or spend credits. Paid episodes are made only when the owner approves a budget for that episode.
+- Lessons from 008: generated people sometimes get doubled, so cut around it; describe one man with the same hair and clothes in every prompt; 1080x1920 clips must be 8 seconds; a spoken first line over the strange image is a strong hook.
