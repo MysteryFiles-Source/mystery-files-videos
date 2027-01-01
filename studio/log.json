@@ -109,5 +109,25 @@
   "trend": "joke new year resolutions",
   "thumbnail": "READY OR NOT, man facing us, yellow accent",
   "experiment": "lifelike AI footage and spoken voices"
+ },
+ {
+  "case": 7,
+  "publish_date": "2027-01-02",
+  "title": "I Ate 12 Grapes Under The Table For A Boyfriend. It Worked. | Wrong Window Files 007",
+  "video_id": "DwU1xxVJnho",
+  "file": "episodes/case-007.mp4",
+  "premise": "the 12 grapes under the table wish works: a very tall, very polite man is now folded up under the dining table and will not come out",
+  "characters": [
+   "me",
+   "dani, who only asks if he is tall",
+   "mom",
+   "him, under the table"
+  ],
+  "culprit": "the grape wish itself; he is stuck until she eats the 12th grape, and mom met dad the same way",
+  "ending": "mom asks how high the ceilings are, he stands up bent against the ceiling and waves, dani texts: ok but IS he tall",
+  "main_format": "path-traced colour room camera and handheld phone clip, two light-theme chats, one wedding photo",
+  "trend": "eating 12 grapes under the table at midnight to get a boyfriend",
+  "thumbnail": "IT WORKED over the smiling man folded under the table, no bubble, grape green accent",
+  "experiment": "real bounced light renderer (room.c + room.py) for warm indoor colour footage; the man is visible in the first frame before anyone mentions him"
  }
 ]
